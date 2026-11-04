@@ -9,11 +9,14 @@
                 </div>
                 <form id="contact-form" action="{{ f.action }}" method="POST" class="contact-form">
                     {% for field in f.fields %}
-                    {% if field.tag == 'textarea' %}
-                    <textarea name="{{ field.name }}" required {{ i18n.placeholder(field.placeholder) }} {{ i18n.aria(field.aria) }}></textarea>
-                    {% else %}
-                    <input type="{{ field.type }}" name="{{ field.name }}" required {{ i18n.placeholder(field.placeholder) }} {{ i18n.aria(field.aria) }}>
-                    {% endif %}
+                    <label class="form-field">
+                        {{ i18n.tag('span', field.label, 'form-field__label') }}
+                        {% if field.tag == 'textarea' %}
+                        <textarea name="{{ field.name }}" required {{ i18n.placeholder(field.placeholder) }}></textarea>
+                        {% else %}
+                        <input type="{{ field.type }}" name="{{ field.name }}" required>
+                        {% endif %}
+                    </label>
                     {% endfor %}
 
                     {% set spinner = '<i class="fas fa-spinner fa-spin" aria-hidden="true"></i> ' %}

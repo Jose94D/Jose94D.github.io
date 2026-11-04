@@ -37,6 +37,16 @@
           ]
         },
         {
+          "icon": "fas fa-mobile-screen-button",
+          "title": {
+            "es": "Móvil",
+            "en": "Mobile"
+          },
+          "lines": [
+            "Kotlin, Jetpack Compose, Android, Room, MapLibre"
+          ]
+        },
+        {
           "icon": "fas fa-database",
           "title": {
             "es": "Bases de datos",
@@ -69,7 +79,7 @@
             "en": "Tools"
           },
           "lines": [
-            "Git, GitHub, VS Code, Linux"
+            "Git, GitHub, GitHub Actions, VS Code, Linux"
           ]
         },
         {

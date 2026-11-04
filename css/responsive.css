@@ -10,9 +10,13 @@
         grid-template-columns: 1fr;
         gap: 24px;
     }
-    .project-card {
-        grid-template-columns: 1fr;
+    .project-card,
+    .project-card--portrait {
+        grid-template-columns: minmax(0, 1fr);
         gap: 24px;
+    }
+    .project-gallery {
+        order: -1;
     }
     .contact-grid {
         grid-template-columns: 1fr;
@@ -26,12 +30,18 @@
         background-attachment: scroll;
     }
 
-    .card::before, 
-    .project-card::before, 
-    .contact-grid::before, 
-    .hero-content::before, 
+    .card::before,
+    .project-card::before,
+    .contact-grid::before,
+    .hero-content::before,
     .profile-sidebar::before {
         display: none !important;
+    }
+
+    /* Flechas y ampliar: área táctil recomendada */
+    .img-carousel-btn {
+        width: 44px;
+        height: 44px;
     }
 
     .main-container {
@@ -47,9 +57,44 @@
     .nav-container {
         padding: 0 16px;
     }
-    
+
+    .nav-right {
+        gap: 10px;
+    }
+
+    .nav-toggle {
+        display: inline-flex;
+    }
+
     .nav-links {
         display: none;
+    }
+
+    .nav-links.is-open {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        padding: 8px 16px 12px;
+        background-color: rgba(7, 9, 19, 0.98);
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-links.is-open a {
+        display: block;
+        padding: 12px 4px;
+        font-size: 1rem;
+    }
+
+    .nav-links.is-open a::after {
+        display: none;
+    }
+
+    .nav-links.is-open a.active {
+        color: var(--accent);
     }
 
     .hero-content {

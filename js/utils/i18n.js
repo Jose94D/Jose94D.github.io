@@ -65,6 +65,11 @@ export function toggleLanguage() {
         }
     });
 
+    // Texto alternativo de las imágenes
+    document.querySelectorAll('[data-es-alt]').forEach(img => {
+        img.alt = img.getAttribute(`data-${currentLang}-alt`);
+    });
+
     const langToggleBtn = document.getElementById('lang-toggle');
     if (langToggleBtn) {
         if (currentLang === 'en' && langToggleBtn.getAttribute('data-en-aria')) {

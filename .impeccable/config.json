@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "css/components.css"
+        ],
+        "createdAt": "2026-11-04T15:56:01.195Z",
+        "reason": "user confirmed: asked to restore the accent bar in Skills and Education with a screenshot"
+      }
+    ]
+  }
+}

@@ -2,15 +2,17 @@
     --bg-color: #070913;
     --card-bg: rgba(17, 24, 39, 0.82);
     --card-hover-bg: rgba(30, 41, 59, 0.90);
-    --text-main: #f8fafc;       
-    --text-muted: #f1f5f9;
+    --text-main: #f8fafc;
+    --text-muted: #a8b3c4;
     --accent: #38bdf8;
     --accent-glow: rgba(56, 189, 248, 0.25);
     --accent-hover: #0ea5e9;
-    --border-color: rgba(51, 65, 85, 0.55);    
+    --border-color: rgba(51, 65, 85, 0.55);
     --border-glow: rgba(56, 189, 248, 0.6);
     --radius: 16px;
     --transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    --font-display: 'Bricolage Grotesque', 'Segoe UI', sans-serif;
+    --font-body: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
 * {
@@ -20,13 +22,15 @@
 }
 
 html {
+    scrollbar-color: #334155 var(--bg-color);
     scroll-behavior: smooth;
+    scroll-padding-top: 84px;
     overflow-x: clip;
     max-width: 100vw;
 }
 
 body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-family: var(--font-body);
     background: linear-gradient(135deg, rgba(7, 9, 19, 0.65) 0%, rgba(15, 23, 42, 0.75) 100%), url('../assets/img/background.png');
     background-size: cover;
     background-position: center;
@@ -39,6 +43,20 @@ body {
     overflow-x: clip;
     max-width: 100vw;
     position: relative;
+}
+
+button {
+    font-family: inherit;
+}
+
+::selection {
+    background-color: rgba(56, 189, 248, 0.35);
+    color: #ffffff;
+}
+
+input,
+textarea {
+    caret-color: var(--accent);
 }
 
 a:focus-visible,

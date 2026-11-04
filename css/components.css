@@ -27,21 +27,14 @@
     border: 1px solid var(--border-color);
     border-radius: var(--radius);
     padding: 35px 28px;
-    text-align: center;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+    text-align: center;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    transition: var(--transition);
-    position: relative;
-    overflow: hidden; 
-}
-
-.profile-sidebar:hover {
-    border-color: var(--border-glow);
-    background-color: var(--card-hover-bg);
-    transform: translateY(-4px);
-    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
 }
 
 .profile-avatar-container {
@@ -73,7 +66,7 @@
 }
 
 .profile-name {
-    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-family: var(--font-display);
     font-size: 1.25rem;
     font-weight: 700;
     margin-bottom: 6px;
@@ -149,23 +142,16 @@
     border-radius: var(--radius);
     padding: 45px;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    transition: var(--transition);
-    position: relative;
-    overflow: hidden; 
-}
-
-.hero-content:hover {
-    border-color: var(--border-glow);
-    background-color: var(--card-hover-bg);
-    transform: translateY(-4px);
-    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
 }
 
 .hero-content h1 {
-    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-family: var(--font-display);
     font-size: 2.3rem;
     font-weight: 800;
     letter-spacing: -1.2px;
@@ -236,13 +222,24 @@
     border: 1px solid var(--border-color);
     border-radius: var(--radius);
     padding: 28px;
-    transition: var(--transition);
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
     height: 100%;
     display: flex;
     flex-direction: column;
-    position: relative;
-    overflow: hidden;
+}
+
+.card:hover, .hero-content:hover, .profile-sidebar:hover, .contact-grid:hover, .project-card:hover {
+    border-color: var(--border-glow);
+    background-color: var(--card-hover-bg);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
+}
+
+.card:hover {
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.45);
 }
 
 .card::before, .project-card::before, .contact-grid::before, .hero-content::before, .profile-sidebar::before {
@@ -267,13 +264,6 @@
 .card > *, .project-card > *, .contact-grid > *, .hero-content > *, .profile-sidebar > * {
     position: relative;
     z-index: 2;
-}
-
-.card:hover {
-    border-color: var(--border-glow);
-    background-color: var(--card-hover-bg);
-    transform: translateY(-4px);
-    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.45);
 }
 
 .card-flex-start {
@@ -306,7 +296,7 @@
 }
 
 .experience-title {
-    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-family: var(--font-display);
     font-size: 1.1rem;
     font-weight: 700;
     color: var(--text-main);
@@ -349,9 +339,9 @@
     border-radius: var(--radius);
     padding: 35px;
     display: grid;
-    grid-template-columns: 1fr 340px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
     gap: 35px;
-    align-items: center;
+    align-items: start;
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
     transition: var(--transition);
     position: relative;
@@ -359,26 +349,20 @@
     height: 100%;
 }
 
-.project-card:hover {
-    border-color: var(--border-glow);
-    background-color: var(--card-hover-bg);
-    transform: translateY(-4px);
-    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
-}
-
 .project-info h3 {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 1.4rem;
-    font-weight: 700;
-    margin-bottom: 14px;
+    font-family: var(--font-display);
+    font-size: clamp(1.65rem, 1.2rem + 1.4vw, 2.1rem);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 16px;
     color: var(--text-main);
     text-align: left;
-    letter-spacing: -0.5px;
+    letter-spacing: -0.03em;
 }
 
 .project-desc {
-    color: var(--text-muted); 
-    font-size: 0.95rem; 
+    color: var(--text-muted);
+    font-size: 0.95rem;
     margin-bottom: 14px;
 }
 
@@ -418,13 +402,13 @@
 }
 
 .project-link {
-    color: var(--accent); 
-    text-decoration: none; 
-    font-weight: 600; 
-    font-size: 0.9rem; 
-    display: inline-flex; 
-    align-items: center; 
-    gap: 8px; 
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     transition: var(--transition);
 }
 
@@ -441,7 +425,80 @@
     transition: var(--transition);
     width: 100%;
     aspect-ratio: 16 / 11;
+    background-color: rgba(7, 9, 19, 0.6);
 }
+
+/* Centrada verticalmente frente al texto de la tarjeta */
+.project-gallery {
+    align-self: center;
+}
+
+.carousel-dots {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 6px;
+}
+
+/* Punto de 8px con área táctil de 28px */
+.carousel-dot {
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-dot::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--text-muted);
+    opacity: 0.4;
+    transition: opacity 0.2s ease-out, background-color 0.2s ease-out;
+}
+
+.carousel-dot:hover::before {
+    opacity: 0.8;
+}
+
+.carousel-dot[aria-current="true"]::before {
+    background-color: var(--accent);
+    opacity: 1;
+}
+
+.project-caption {
+    min-height: 2.8em;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    line-height: 1.4;
+    text-align: center;
+    text-wrap: balance;
+}
+
+.project-caption__item {
+    display: none;
+}
+
+.project-caption__item.is-active {
+    display: inline;
+}
+
+/* Capturas de celular: columna angosta y más alta para que no queden diminutas */
+.project-card--portrait {
+    grid-template-columns: minmax(0, 1fr) 340px;
+}
+
+.project-card--portrait .project-screenshot-container {
+    aspect-ratio: 4 / 5;
+}
+
 
 .project-screenshot-container::after {
     content: '';
@@ -471,9 +528,14 @@
     width: 100%;
     height: 100%;
     display: block;
-    object-fit: cover;
+    object-fit: contain;
     object-position: center;
     transition: var(--transition);
+    cursor: zoom-in;
+}
+
+.img-carousel-track {
+    touch-action: pan-y pinch-zoom;
 }
 
 .project-screenshot-container:hover .project-screenshot {
@@ -514,38 +576,104 @@
 .prev-btn { left: 8px; }
 .next-btn { right: 8px; }
 
+.expand-btn {
+    top: 8px;
+    right: 8px;
+    transform: none;
+}
+
+html:has(.lightbox[open]) {
+    overflow: hidden;
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    border: 0;
+    padding: 0;
+    background: rgba(7, 9, 19, 0.92);
+    touch-action: pan-y pinch-zoom;
+}
+
+.lightbox[open] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.lightbox__img {
+    max-width: 92%;
+    max-height: calc(100% - 110px);
+    border-radius: 8px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.lightbox .img-carousel-btn {
+    width: 44px;
+    height: 44px;
+}
+
+.lightbox__close {
+    top: 16px;
+    right: 16px;
+    transform: none;
+}
+
+.lightbox__info {
+    max-width: 92%;
+    text-align: center;
+}
+
+.lightbox__caption {
+    color: var(--text-main);
+    font-size: 0.95rem;
+    line-height: 1.4;
+    text-wrap: balance;
+}
+
+.lightbox__counter {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
 .card-header-title {
-    font-family: 'Plus Jakarta Sans', sans-serif; 
-    font-size: 1.15rem; 
-    font-weight: 700; 
-    margin-bottom: 24px; 
-    color: var(--text-main); 
-    text-align: left; 
-    display: flex; 
-    align-items: center; 
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: var(--text-main);
+    text-align: left;
+    display: flex;
+    align-items: center;
     gap: 10px;
 }
 
 .card-inner-stack {
-    display: flex; 
-    flex-direction: column; 
+    display: flex;
+    flex-direction: column;
     gap: 24px;
 }
 
 .stack-item-title {
-    font-size: 0.98rem; 
-    color: var(--text-main); 
-    font-weight: 600; 
-    display: flex; 
-    align-items: center; 
-    gap: 8px; 
+    font-size: 0.98rem;
+    color: var(--text-main);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
     margin-bottom: 4px;
 }
 
 .stack-item-desc {
-    font-size: 0.87rem; 
-    color: var(--text-muted); 
-    text-align: left; 
+    font-size: 0.87rem;
+    color: var(--text-muted);
+    text-align: left;
     margin: 0;
 }
 
@@ -595,15 +723,8 @@
     overflow: hidden;
 }
 
-.contact-grid:hover {
-    border-color: var(--border-glow);
-    background-color: var(--card-hover-bg);
-    transform: translateY(-4px);
-    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
-}
-
 .contact-text h2 {
-    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-family: var(--font-display);
     font-size: 2.1rem;
     font-weight: 800;
     letter-spacing: -1px;
@@ -624,6 +745,18 @@
     flex-direction: column;
     gap: 18px;
     position: relative;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-field__label {
+    color: var(--text-main);
+    font-size: 0.85rem;
+    font-weight: 600;
 }
 
 .contact-form input,
@@ -730,7 +863,7 @@
 .stack-icon { color: var(--accent); font-size: 0.85rem; }
 .stack-icon--lg { font-size: 1rem; }
 .stack-item-desc--spaced { margin-top: 3px; }
-.project-actions { margin-top: 20px; }
+.project-actions { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px 24px; }
 .project-link__icon { font-size: 1.1rem; }
 
 /* Tarjeta de perfil: stack y datos de contacto */

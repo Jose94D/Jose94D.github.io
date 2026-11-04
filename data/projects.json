@@ -4,12 +4,38 @@
     "es": "Proyectos Destacados",
     "en": "Featured Projects"
   },
+  "labels": {
+    "prev": {
+      "es": "Imagen anterior",
+      "en": "Previous image"
+    },
+    "next": {
+      "es": "Imagen siguiente",
+      "en": "Next image"
+    },
+    "expand": {
+      "es": "Ver imagen en grande",
+      "en": "View larger image"
+    },
+    "close": {
+      "es": "Cerrar",
+      "en": "Close"
+    },
+    "viewer": {
+      "es": "Visor de capturas",
+      "en": "Screenshot viewer"
+    },
+    "dot": {
+      "es": "Ver imagen",
+      "en": "View image"
+    }
+  },
   "projects": [
     {
       "name": "GunplaScraper-Chile",
       "description": {
-        "es": "Herramienta de automatización y Web Scraping para monitoreo de mercado en tiempo real de coleccionables en Chile. Desarrollo enfocado en extracción de datos, procesamiento y centralización de información.",
-        "en": "Automation and Web Scraping tool for real-time market monitoring of collectibles in Chile. Development focused on data extraction, processing, and information centralization from multiple e-commerce sources."
+        "es": "Radar de precios de Gunpla en Chile, publicado en su propio dominio. Recorre automáticamente las tiendas especializadas, agrupa en un solo producto las publicaciones de un mismo modelo y guarda el historial de precios de cada tienda.",
+        "en": "Gunpla price tracker for Chile, live on its own domain. It automatically crawls specialized stores, groups each model's listings into a single product, and keeps a price history per store."
       },
       "tags": [
         {
@@ -29,6 +55,10 @@
           "label": "Jinja2"
         },
         {
+          "icon": "fab fa-bootstrap",
+          "label": "Bootstrap 5"
+        },
+        {
           "icon": "fas fa-network-wired",
           "label": "Requests"
         },
@@ -37,14 +67,38 @@
           "label": "BeautifulSoup4"
         },
         {
+          "icon": "fas fa-shield-alt",
+          "label": "cloudscraper"
+        },
+        {
           "icon": "fas fa-clock",
           "label": "APScheduler"
         },
         {
           "icon": "fas fa-chart-line",
           "label": "Chart.js"
+        },
+        {
+          "icon": "fas fa-file-excel",
+          "label": "openpyxl"
+        },
+        {
+          "icon": "fas fa-server",
+          "label": "Waitress"
+        },
+        {
+          "icon": "fas fa-gears",
+          "label": "GitHub Actions"
         }
       ],
+      "live": {
+        "url": "https://www.gunplascraper-chile.cl/",
+        "icon": "fas fa-arrow-up-right-from-square",
+        "label": {
+          "es": "Ver sitio en vivo",
+          "en": "Visit live site"
+        }
+      },
       "repo": {
         "url": "https://github.com/Jose94D/GunplaScrapper-Chile",
         "label": {
@@ -53,22 +107,83 @@
         }
       },
       "screenshots": [
-        "assets/img/captura_gunpla_1.png",
-        "assets/img/captura_gunpla_2.png",
-        "assets/img/captura_gunpla_3.png"
+        {
+          "src": "assets/img/captura_gunpla_inicio.webp",
+          "caption": {
+            "es": "Inicio con las cifras del radar y el carrusel de novedades",
+            "en": "Home page with tracker stats and the news carousel"
+          }
+        },
+        {
+          "src": "assets/img/captura_gunpla_catalogo.webp",
+          "caption": {
+            "es": "Catálogo filtrado por grado, en cuadrícula",
+            "en": "Catalog filtered by grade, in grid view"
+          }
+        },
+        {
+          "src": "assets/img/captura_gunpla_catalogo_lista.webp",
+          "caption": {
+            "es": "El mismo catálogo en vista de lista",
+            "en": "The same catalog in list view"
+          }
+        },
+        {
+          "src": "assets/img/captura_gunpla_producto.webp",
+          "caption": {
+            "es": "Ficha de producto con mejor precio, tienda y ahorro",
+            "en": "Product page with best price, store, and savings"
+          }
+        },
+        {
+          "src": "assets/img/captura_gunpla_producto_historial.webp",
+          "caption": {
+            "es": "Historial de precios por tienda",
+            "en": "Price history per store"
+          }
+        },
+        {
+          "src": "assets/img/captura_gunpla_admin_resumen.webp",
+          "caption": {
+            "es": "Panel de administración: resumen del sitio",
+            "en": "Admin panel: site overview"
+          }
+        },
+        {
+          "src": "assets/img/captura_gunpla_admin_visitas.webp",
+          "caption": {
+            "es": "Panel de administración: visitas y páginas vistas",
+            "en": "Admin panel: visits and page views"
+          }
+        },
+        {
+          "src": "assets/img/captura_gunpla_admin_duplicados.webp",
+          "caption": {
+            "es": "Panel de administración: posibles duplicados por fusionar",
+            "en": "Admin panel: possible duplicates to merge"
+          }
+        }
       ],
       "highlights": [
         {
-          "es": "Plataforma que recolecta precios de 8 tiendas e-commerce chilenas cada 12 horas (scraping programado con APScheduler) y guarda el historial de más de 400 productos en SQLite.",
-          "en": "Platform that collects prices from 8 Chilean e-commerce stores every 12 hours (scheduled scraping with APScheduler) and keeps a price history of 400+ products in SQLite."
+          "es": "Sitio en producción con cerca de 300 kits disponibles, actualizado dos veces al día: 8 scrapers integrados, 7 tiendas activas en el sitio publicado.",
+          "en": "Production site with around 300 available kits, updated twice a day: 8 integrated scrapers, 7 stores active on the live site."
         },
         {
-          "es": "Arquitectura modular con Flask Blueprints, capa de acceso a datos y un scraper independiente por tienda, además de registro de acciones administrativas.",
-          "en": "Modular architecture with Flask Blueprints, a data access layer, and an independent scraper per store, plus logging of administrative actions."
+          "es": "Scraping responsable: cada tienda se evaluó contra su robots.txt, con pausas entre páginas y reintentos ante errores temporales.",
+          "en": "Responsible scraping: every store was checked against its robots.txt, with pauses between pages and retries on temporary errors."
         },
         {
-          "es": "Catálogo unificado que fusiona productos duplicados entre tiendas, con filtros, ordenamiento, paginación, gráficos de precios históricos y modo oscuro.",
-          "en": "Unified catalog that merges duplicate products across stores, with filters, sorting, pagination, historical price charts, and dark mode."
+          "es": "Arquitectura con Flask Blueprints, lógica y SQL separados de las rutas y un scraper independiente por tienda, con pruebas de regresión que corren en GitHub Actions en cada push.",
+          "en": "Architecture with Flask Blueprints, logic and SQL kept apart from routes, and an independent scraper per store, with regression tests running on GitHub Actions on every push."
+        },
+        {
+          "es": "Panel de administración con detección y fusión de duplicados, métricas de visitas, reportes en Excel y respaldos, protegido con token CSRF, contraseñas con hash y límite de intentos.",
+          "en": "Admin panel with duplicate detection and merging, visit metrics, Excel reports, and backups, protected with CSRF tokens, hashed passwords, and login rate limiting."
+        },
+        {
+          "es": "Catálogo unificado con filtros por grado, gráficos de precios históricos, sello de mínimo histórico y modo claro y oscuro.",
+          "en": "Unified catalog with grade filters, historical price charts, an all-time-low badge, and light and dark modes."
         }
       ]
     },
@@ -102,6 +217,10 @@
           "label": "Flask"
         },
         {
+          "icon": "fas fa-user-lock",
+          "label": "Flask-Login"
+        },
+        {
           "icon": "fas fa-database",
           "label": "SQLite"
         },
@@ -126,8 +245,139 @@
         }
       },
       "screenshots": [
-        "assets/img/captura_landing_1.png",
-        "assets/img/captura_landing_2.png"
+        {
+          "src": "assets/img/captura_landing_1.png",
+          "caption": {
+            "es": "Landing pública con portada, presentación y contacto",
+            "en": "Public landing page with hero, about, and contact sections"
+          }
+        },
+        {
+          "src": "assets/img/captura_landing_2.png",
+          "caption": {
+            "es": "Panel de administración: visibilidad y orden de los módulos",
+            "en": "Admin panel: module visibility and order"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Visenda",
+      "description": {
+        "es": "App Android para visitadores en terreno. Importa el kardex de clientes desde Excel, controla las visitas de cada ciclo por empresa y calcula la ruta óptima del día según los horarios de atención. Funciona 100% offline, sin servidor ni cuentas: los datos no salen del teléfono.",
+        "en": "Android app for field sales reps. It imports the client list from Excel, tracks each cycle's visits per company, and calculates the best daily route based on client opening hours. It works 100% offline, with no server or accounts: data never leaves the phone."
+      },
+      "highlights": [
+        {
+          "es": "Optimizador de rutas propio en Kotlin con ventanas de horario y colación, y rutas y mapas offline con Valhalla y MapLibre, descargables por región de Chile.",
+          "en": "Custom route optimizer in Kotlin with time windows and lunch breaks, plus offline routing and maps with Valhalla and MapLibre, downloadable per Chilean region."
+        },
+        {
+          "es": "Importación de Excel con lector .xlsx propio: detecta columnas, agrupa oficinas de un mismo cliente y reimporta sin duplicar ni perder visitas.",
+          "en": "Excel import with a custom .xlsx reader: it detects columns, groups a client's offices, and re-imports without duplicating or losing visits."
+        },
+        {
+          "es": "Seguridad y privacidad: base de datos cifrada con SQLCipher (AES-256), bloqueo biométrico y respaldo cifrado, diseñada considerando la Ley 21.719 de datos personales.",
+          "en": "Security and privacy: database encrypted with SQLCipher (AES-256), biometric lock, and encrypted backups, designed with Chile's Law 21.719 on personal data in mind."
+        },
+        {
+          "es": "Cada push compila el APK en GitHub Actions; los mapas se generan y publican con un flujo propio en el repositorio visenda-mapas.",
+          "en": "Every push builds the APK on GitHub Actions; maps are generated and published by a dedicated workflow in the visenda-mapas repository."
+        }
+      ],
+      "tags": [
+        {
+          "icon": "fas fa-code",
+          "label": "Kotlin"
+        },
+        {
+          "icon": "fas fa-mobile-screen-button",
+          "label": "Jetpack Compose"
+        },
+        {
+          "icon": "fab fa-android",
+          "label": "Android"
+        },
+        {
+          "icon": "fas fa-database",
+          "label": "Room"
+        },
+        {
+          "icon": "fas fa-lock",
+          "label": "SQLCipher"
+        },
+        {
+          "icon": "fas fa-map",
+          "label": "MapLibre"
+        },
+        {
+          "icon": "fas fa-route",
+          "label": "Valhalla"
+        },
+        {
+          "icon": "fas fa-gears",
+          "label": "GitHub Actions"
+        }
+      ],
+      "live": {
+        "url": "https://github.com/Jose94D/Visenda/releases/latest",
+        "icon": "fas fa-download",
+        "label": {
+          "es": "Descargar APK",
+          "en": "Download APK"
+        }
+      },
+      "repo": {
+        "url": "https://github.com/Jose94D/Visenda",
+        "label": {
+          "es": "Ver repositorio en GitHub",
+          "en": "View repository on GitHub"
+        }
+      },
+      "portrait": true,
+      "screenshots": [
+        {
+          "src": "assets/img/captura_visenda_inicio.webp",
+          "caption": {
+            "es": "Inicio: avance del ciclo por empresa y clientes en riesgo",
+            "en": "Home: cycle progress per company and at-risk clients"
+          }
+        },
+        {
+          "src": "assets/img/captura_visenda_clientes.webp",
+          "caption": {
+            "es": "Clientes agrupados por estado y filtrables por empresa",
+            "en": "Clients grouped by status and filterable by company"
+          }
+        },
+        {
+          "src": "assets/img/captura_visenda_perfil.webp",
+          "caption": {
+            "es": "Perfil del cliente con sus visitas por ciclo",
+            "en": "Client profile with visits per cycle"
+          }
+        },
+        {
+          "src": "assets/img/captura_visenda_planificar.webp",
+          "caption": {
+            "es": "Planificar: clientes sugeridos con el motivo de cada uno",
+            "en": "Planning: suggested clients with the reason for each"
+          }
+        },
+        {
+          "src": "assets/img/captura_visenda_ruta.webp",
+          "caption": {
+            "es": "Ruta del día sobre el mapa offline",
+            "en": "Daily route on the offline map"
+          }
+        },
+        {
+          "src": "assets/img/captura_visenda_ajustes.webp",
+          "caption": {
+            "es": "Ajustes: primeros pasos, guía de uso y empresas",
+            "en": "Settings: getting started, user guide, and companies"
+          }
+        }
       ]
     }
   ]

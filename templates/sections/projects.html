@@ -4,19 +4,15 @@
             {{ ui.section_title(projects.icon, projects.title) }}
 
             {% for p in projects.projects %}
-            {# El primer proyecto conserva los ids originales que usa js/main.js #}
-            {% set sfx = '' if loop.first else loop.index %}
-            <div class="project-card">
+            <div class="project-card{% if p.portrait is defined %} project-card--portrait{% endif %}">
                 <div class="project-info">
                     <h3>{{ p.name }}</h3>
                     {{ i18n.tag('p', p.description, 'project-desc') }}
-                    {% if p.highlights is defined %}
                     <ul class="experience-desc project-highlights">
                         {% for h in p.highlights %}
                         {{ i18n.tag('li', h) }}
                         {% endfor %}
                     </ul>
-                    {% endif %}
 
                     <div class="tech-stack">
                         {% for tag in p.tags %}
@@ -25,23 +21,55 @@
                     </div>
 
                     <div class="project-actions">
+                        {% if p.live is defined %}
+                        <a href="{{ p.live.url }}" target="_blank" class="project-link">
+                            <i class="{{ p.live.icon }} project-link__icon" aria-hidden="true"></i> {{ i18n.tag('span', p.live.label) }}
+                        </a>
+                        {% endif %}
                         <a href="{{ p.repo.url }}" target="_blank" class="project-link">
                             <i class="fab fa-github project-link__icon" aria-hidden="true"></i> {{ i18n.tag('span', p.repo.label) }}
                         </a>
                     </div>
                 </div>
 
+                <div class="project-gallery">
                 <div class="project-screenshot-container">
-                    <button class="img-carousel-btn prev-btn" id="imgPrevBtn{{ sfx }}" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+                    <button class="img-carousel-btn prev-btn" {{ i18n.aria(projects.labels.prev) }}><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
 
-                    <div class="img-carousel-track" id="img-track{{ sfx }}">
-                        {% for src in p.screenshots %}
-                        <img src="{{ src }}" alt="{{ p.name }} Preview {{ loop.index }}" class="project-screenshot" width="340" height="200" loading="lazy">
+                    <div class="img-carousel-track">
+                        {% for s in p.screenshots %}
+                        <img src="{{ s.src }}" alt="{{ s.caption.es }}" data-es-alt="{{ s.caption.es }}" data-en-alt="{{ s.caption.en }}" class="project-screenshot" width="340" height="200" loading="lazy">
                         {% endfor %}
                     </div>
 
-                    <button class="img-carousel-btn next-btn" id="imgNextBtn{{ sfx }}" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+                    <button class="img-carousel-btn next-btn" {{ i18n.aria(projects.labels.next) }}><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+                    <button class="img-carousel-btn expand-btn" {{ i18n.aria(projects.labels.expand) }}><i class="fas fa-expand" aria-hidden="true"></i></button>
+                </div>
+
+                <div class="carousel-dots">
+                    {% for s in p.screenshots %}
+                    <button class="carousel-dot" aria-label="{{ projects.labels.dot.es }} {{ loop.index }}" data-es-aria="{{ projects.labels.dot.es }} {{ loop.index }}" data-en-aria="{{ projects.labels.dot.en }} {{ loop.index }}"></button>
+                    {% endfor %}
+                </div>
+
+                {# Oculta para lectores de pantalla: el alt de la imagen ya dice lo mismo #}
+                <p class="project-caption" aria-hidden="true">
+                    {% for s in p.screenshots %}
+                    {{ i18n.tag('span', s.caption, 'project-caption__item') }}
+                    {% endfor %}
+                </p>
                 </div>
             </div>
             {% endfor %}
+
+            <dialog class="lightbox" id="lightbox" {{ i18n.aria(projects.labels.viewer) }}>
+                <button class="img-carousel-btn lightbox__close" {{ i18n.aria(projects.labels.close) }}><i class="fas fa-xmark" aria-hidden="true"></i></button>
+                <button class="img-carousel-btn prev-btn" {{ i18n.aria(projects.labels.prev) }}><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                <img class="lightbox__img" alt="">
+                <button class="img-carousel-btn next-btn" {{ i18n.aria(projects.labels.next) }}><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+                <div class="lightbox__info" aria-live="polite">
+                    <p class="lightbox__caption"></p>
+                    <p class="lightbox__counter"></p>
+                </div>
+            </dialog>
         </section>

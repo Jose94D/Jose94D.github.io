@@ -35,12 +35,6 @@
         "url": m.url,
         "image": m.url ~ hero.avatar.src,
         "email": "mailto:" ~ pr.email,
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": pr.address.locality,
-            "addressRegion": pr.address.region,
-            "addressCountry": pr.address.country
-        },
         "alumniOf": pr.alumni_of,
         "knowsAbout": pr.knows_about,
         "sameAs": site.social | selectattr("external") | map(attribute="url") | list

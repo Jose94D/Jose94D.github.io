@@ -41,36 +41,4 @@ document.addEventListener('DOMContentLoaded', () => {
             }, 2500);
         });
     }
-
-    // 4. Lógica del Carrusel de Imágenes
-    const track = document.getElementById('img-track');
-    const prevBtn = document.getElementById('imgPrevBtn');
-    const nextBtn = document.getElementById('imgNextBtn');
-    let currentSlide = 0;
-
-    if (track && prevBtn && nextBtn) {
-        const slides = Array.from(track.children);
-        
-        function updateCarousel() {
-            track.style.transform = `translateX(-${currentSlide * 100}%)`;
-            prevBtn.disabled = currentSlide === 0;
-            nextBtn.disabled = currentSlide === slides.length - 1;
-        }
-
-        nextBtn.addEventListener('click', () => {
-            if (currentSlide < slides.length - 1) {
-                currentSlide++;
-                updateCarousel();
-            }
-        });
-
-        prevBtn.addEventListener('click', () => {
-            if (currentSlide > 0) {
-                currentSlide--;
-                updateCarousel();
-            }
-        });
-
-        updateCarousel();
-    }
 });

@@ -7,9 +7,9 @@
   "form": {
     "action": "https://formspree.io/f/mljeldzj",
     "fields": [
-      { "tag": "input", "type": "text", "name": "name", "placeholder": { "es": "Nombre", "en": "Name" }, "aria": { "es": "Nombre", "en": "Name" } },
-      { "tag": "input", "type": "email", "name": "email", "placeholder": { "es": "Correo electrónico", "en": "Email address" }, "aria": { "es": "Correo electrónico", "en": "Email address" } },
-      { "tag": "textarea", "name": "message", "placeholder": { "es": "Cuéntame sobre tu proyecto...", "en": "Tell me about your project..." }, "aria": { "es": "Mensaje", "en": "Message" } }
+      { "tag": "input", "type": "text", "name": "name", "label": { "es": "Nombre", "en": "Name" } },
+      { "tag": "input", "type": "email", "name": "email", "label": { "es": "Correo electrónico", "en": "Email address" } },
+      { "tag": "textarea", "name": "message", "placeholder": { "es": "Cuéntame sobre tu proyecto...", "en": "Tell me about your project..." }, "label": { "es": "Mensaje", "en": "Message" } }
     ],
     "submit": {
       "label": { "es": "Enviar mensaje", "en": "Send message" },

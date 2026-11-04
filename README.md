@@ -19,7 +19,3 @@ Contenido en `data/*.json`, estructura en `templates/`, salida en `index.html`.
 - Nuevo proyecto: agregar un objeto a `projects` en `data/projects.json`.
 - Nueva habilidad: agregar una línea en `data/skills.json`.
 - Nuevo trabajo: agregar un objeto a `jobs` en `data/experience.json`.
-
-Nota: los ids del carrusel (`imgPrevBtn`, `img-track`...) los usa `js/main.js`.
-El primer proyecto conserva los ids originales; para varios carruseles hay que
-pasar `main.js` a selectores por clase.
