@@ -379,6 +379,149 @@
           }
         }
       ]
+    },
+    {
+      "name": {
+        "es": "E-commerce MERN",
+        "en": "MERN E-commerce"
+      },
+      "kicker": {
+        "es": "Proyecto de título",
+        "en": "Capstone project"
+      },
+      "description": {
+        "es": "Tienda online de accesorios automotrices con panel de administración, nacida como mi seminario de título (2023) y modernizada en 2026. Los clientes navegan el catálogo, arman su carro y pagan con PayPal; el administrador gestiona productos, pedidos y usuarios.",
+        "en": "Online store for car accessories with an admin panel, built as my degree capstone project (2023) and modernized in 2026. Customers browse the catalog, fill their cart and pay with PayPal; the admin manages products, orders and users."
+      },
+      "highlights": [
+        {
+          "es": "API REST en Express sobre MongoDB y dos apps React con Redux Toolkit: la tienda y el panel de administración.",
+          "en": "Express REST API on MongoDB and two React apps with Redux Toolkit: the store and the admin panel."
+        },
+        {
+          "es": "Seguridad revisada: JWT, bcrypt, rutas por rol, precios calculados en la API, validación de datos, bloqueo de inyección de operadores y límite de intentos de login.",
+          "en": "Hardened security: JWT, bcrypt, role-based routes, server-side pricing, input validation, operator-injection protection and login rate limiting."
+        },
+        {
+          "es": "Tests de la API y de la tienda en GitHub Actions, y todo el stack levantado con un solo comando de Docker Compose.",
+          "en": "API and store tests on GitHub Actions, and the whole stack running with a single Docker Compose command."
+        }
+      ],
+      "tags": [
+        {
+          "icon": "fab fa-react",
+          "label": "React 19"
+        },
+        {
+          "icon": "fas fa-layer-group",
+          "label": "Redux Toolkit"
+        },
+        {
+          "icon": "fas fa-bolt",
+          "label": "Vite"
+        },
+        {
+          "icon": "fab fa-node-js",
+          "label": "Node.js"
+        },
+        {
+          "icon": "fas fa-server",
+          "label": "Express"
+        },
+        {
+          "icon": "fas fa-leaf",
+          "label": "MongoDB"
+        },
+        {
+          "icon": "fas fa-key",
+          "label": "JWT"
+        },
+        {
+          "icon": "fab fa-paypal",
+          "label": "PayPal"
+        },
+        {
+          "icon": "fab fa-bootstrap",
+          "label": "Bootstrap 5"
+        },
+        {
+          "icon": "fas fa-vial",
+          "label": "Vitest"
+        },
+        {
+          "icon": "fab fa-docker",
+          "label": "Docker"
+        },
+        {
+          "icon": "fas fa-gears",
+          "label": "GitHub Actions"
+        }
+      ],
+      "repo": {
+        "url": "https://github.com/Jose94D/Seminario-de-titulo-E-commerce",
+        "label": {
+          "es": "Ver repositorio en GitHub",
+          "en": "View repository on GitHub"
+        }
+      },
+      "screenshots": [
+        {
+          "src": "assets/img/captura_ecommerce_inicio.webp",
+          "caption": {
+            "es": "Inicio con producto destacado, categorías y novedades",
+            "en": "Home page with featured product, categories and new arrivals"
+          }
+        },
+        {
+          "src": "assets/img/captura_ecommerce_producto.webp",
+          "caption": {
+            "es": "Ficha de producto con precio, stock y especificaciones",
+            "en": "Product page with price, stock and specifications"
+          }
+        },
+        {
+          "src": "assets/img/captura_ecommerce_carrito.webp",
+          "caption": {
+            "es": "Carro con los pasos de la compra y el resumen del total",
+            "en": "Cart with checkout steps and order total"
+          }
+        },
+        {
+          "src": "assets/img/captura_ecommerce_confirmar_pedido.webp",
+          "caption": {
+            "es": "Resumen del pedido antes de pagar con PayPal",
+            "en": "Order summary before paying with PayPal"
+          }
+        },
+        {
+          "src": "assets/img/captura_ecommerce_perfil.webp",
+          "caption": {
+            "es": "Mi cuenta: pedidos con su estado de pago y entrega",
+            "en": "My account: orders with payment and delivery status"
+          }
+        },
+        {
+          "src": "assets/img/captura_ecommerce_admin_resumen.webp",
+          "caption": {
+            "es": "Panel: ingresos, pedidos por entregar y stock bajo",
+            "en": "Admin panel: revenue, pending deliveries and low stock"
+          }
+        },
+        {
+          "src": "assets/img/captura_ecommerce_admin_productos.webp",
+          "caption": {
+            "es": "Panel: gestión de productos con stock y precio",
+            "en": "Admin panel: product management with stock and price"
+          }
+        },
+        {
+          "src": "assets/img/captura_ecommerce_admin_pedidos.webp",
+          "caption": {
+            "es": "Panel: ventas con estado de pago y envío",
+            "en": "Admin panel: sales with payment and shipping status"
+          }
+        }
+      ]
     }
   ]
 }

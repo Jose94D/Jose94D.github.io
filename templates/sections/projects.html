@@ -6,7 +6,8 @@
             {% for p in projects.projects %}
             <div class="project-card{% if p.portrait is defined %} project-card--portrait{% endif %}">
                 <div class="project-info">
-                    <h3>{{ p.name }}</h3>
+                    {% if p.kicker is defined %}{{ i18n.tag('p', p.kicker, 'project-kicker') }}{% endif %}
+                    {{ i18n.tag('h3', p.name) }}
                     {{ i18n.tag('p', p.description, 'project-desc') }}
                     <ul class="experience-desc project-highlights">
                         {% for h in p.highlights %}

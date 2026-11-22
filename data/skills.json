@@ -21,8 +21,8 @@
           "title": "Backend",
           "lines": [
             {
-              "es": "Python, Flask, Flask Blueprints, Jinja2, autenticación, paneles de administración, web scraping (Requests, BeautifulSoup4), APScheduler",
-              "en": "Python, Flask, Flask Blueprints, Jinja2, authentication, admin panels, web scraping (Requests, BeautifulSoup4), APScheduler"
+              "es": "Python, Flask, Flask Blueprints, Jinja2, Node.js, Express, APIs REST, autenticación (JWT, bcrypt), paneles de administración, web scraping (Requests, BeautifulSoup4), APScheduler",
+              "en": "Python, Flask, Flask Blueprints, Jinja2, Node.js, Express, REST APIs, authentication (JWT, bcrypt), admin panels, web scraping (Requests, BeautifulSoup4), APScheduler"
             }
           ]
         },
@@ -31,8 +31,8 @@
           "title": "Frontend",
           "lines": [
             {
-              "es": "JavaScript, HTML5, CSS3, Bootstrap, Chart.js, diseño responsivo",
-              "en": "JavaScript, HTML5, CSS3, Bootstrap, Chart.js, responsive design"
+              "es": "JavaScript, React, Redux Toolkit, Vite, HTML5, CSS3, Bootstrap, Chart.js, diseño responsivo",
+              "en": "JavaScript, React, Redux Toolkit, Vite, HTML5, CSS3, Bootstrap, Chart.js, responsive design"
             }
           ]
         },
@@ -54,8 +54,8 @@
           },
           "lines": [
             {
-              "es": "SQL, SQLite, PostgreSQL, MySQL, modelado entidad-relación",
-              "en": "SQL, SQLite, PostgreSQL, MySQL, entity-relationship modeling"
+              "es": "SQL, SQLite, PostgreSQL, MySQL, MongoDB (Mongoose), modelado entidad-relación",
+              "en": "SQL, SQLite, PostgreSQL, MySQL, MongoDB (Mongoose), entity-relationship modeling"
             }
           ]
         },
@@ -79,7 +79,7 @@
             "en": "Tools"
           },
           "lines": [
-            "Git, GitHub, GitHub Actions, VS Code, Linux"
+            "Git, GitHub, GitHub Actions, Docker, VS Code, Linux"
           ]
         },
         {
@@ -88,7 +88,7 @@
             "en": "Basic knowledge"
           },
           "lines": [
-            "Java, C#, Node.js, ReactJS, Docker, MongoDB, Oracle, Power BI",
+            "Java, C#, Oracle, Power BI",
             {
               "es": "Scrum (certificado SFC), metodologías ágiles, Trello, Jira",
               "en": "Scrum (SFC certified), agile methodologies, Trello, Jira"
