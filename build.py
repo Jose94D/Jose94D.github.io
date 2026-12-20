@@ -11,6 +11,7 @@ Diseño (SOLID):
 """
 from __future__ import annotations
 
+import hashlib
 import json
 from dataclasses import dataclass
 from datetime import date
@@ -53,6 +54,12 @@ class HtmlRenderer:
         return self._env.get_template(template).render(**context)
 
 
+def asset_version(root: Path) -> str:
+    """Huella de css/ y js/: cambia la URL al editarlos y el navegador no usa copias viejas."""
+    files = sorted([*root.glob("css/**/*.css"), *root.glob("js/**/*.js")])
+    return hashlib.sha256(b"".join(f.read_bytes() for f in files)).hexdigest()[:8]
+
+
 @dataclass(frozen=True)
 class Artifact:
     """Un archivo que se genera: plantilla de entrada y nombre de salida."""
@@ -84,7 +91,11 @@ class SiteBuilder:
         self._today = today
 
     def build(self) -> list[Path]:
-        context = {**self._source.load(), "build_date": self._today().isoformat()}
+        context = {
+            **self._source.load(),
+            "build_date": self._today().isoformat(),
+            "asset_version": asset_version(self._output_dir),
+        }
         written = []
         for artifact in self._artifacts:
             path = self._output_dir / artifact.output

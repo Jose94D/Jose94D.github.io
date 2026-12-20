@@ -519,7 +519,7 @@
 }
 
 .app-card .project-screenshot-container {
-    aspect-ratio: 6 / 5;
+    aspect-ratio: 4 / 3;
 }
 
 /* Deslizar sobre la captura mueve la fila de apps, no el carrusel */
@@ -527,7 +527,8 @@
     touch-action: auto;
 }
 
-/* La leyenda se ve al ampliar la captura */
+/* Tarjeta compacta: la leyenda y el contador se ven al ampliar la captura */
+.app-card .carousel-dots,
 .app-card .project-caption {
     display: none;
 }
@@ -538,7 +539,7 @@
     font-weight: 700;
     line-height: 1.2;
     letter-spacing: -0.02em;
-    margin: 8px 0;
+    margin: 16px 0 8px;
 }
 
 .app-card .project-desc {

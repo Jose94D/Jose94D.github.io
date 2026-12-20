@@ -76,10 +76,6 @@
         scroll-snap-align: start;
     }
 
-    .app-card .carousel-dots {
-        display: none;
-    }
-
     .nav-container {
         padding: 0 16px;
     }
