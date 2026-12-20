@@ -132,7 +132,9 @@
     "knows_about": [
       "Python",
       "Flask",
+      "FastAPI",
       "JavaScript",
+      "TypeScript",
       "SQL",
       "SQLite",
       "Jinja2",

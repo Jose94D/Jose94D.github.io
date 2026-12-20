@@ -44,7 +44,10 @@ class ImageCarousel {
         this.track.addEventListener('click', () => openLightbox(this));
         gallery.querySelector('.expand-btn').addEventListener('click', () => openLightbox(this));
         this.dots.forEach((dot, i) => dot.addEventListener('click', () => this.goTo(i)));
-        addSwipe(this.track, () => this.goTo(this.index - 1), () => this.goTo(this.index + 1));
+        // En las apps, deslizar mueve la fila de tarjetas; las capturas se pasan con las flechas
+        if (!gallery.closest('.app-card')) {
+            addSwipe(this.track, () => this.goTo(this.index - 1), () => this.goTo(this.index + 1));
+        }
         this.render();
     }
 

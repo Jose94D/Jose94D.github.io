@@ -499,15 +499,69 @@
     display: inline;
 }
 
-/* Capturas de celular: columna angosta y más alta para que no queden diminutas */
-.project-card--portrait {
-    grid-template-columns: minmax(0, 1fr) 340px;
+/* Apps móviles: fila de tarjetas compactas bajo los proyectos web */
+.apps-block {
+    margin-top: 56px;
 }
 
-.project-card--portrait .project-screenshot-container {
-    aspect-ratio: 4 / 5;
+.apps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
 }
 
+.app-card {
+    padding: 20px;
+}
+
+.app-card .project-gallery {
+    align-self: stretch;
+}
+
+.app-card .project-screenshot-container {
+    aspect-ratio: 6 / 5;
+}
+
+/* Deslizar sobre la captura mueve la fila de apps, no el carrusel */
+.app-card .img-carousel-track {
+    touch-action: auto;
+}
+
+/* La leyenda se ve al ampliar la captura */
+.app-card .project-caption {
+    display: none;
+}
+
+.app-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin: 8px 0;
+}
+
+.app-card .project-desc {
+    font-size: 0.88rem;
+    line-height: 1.55;
+    margin-bottom: 0;
+}
+
+.app-card .tech-stack {
+    gap: 6px;
+    margin: 14px 0;
+}
+
+.app-card .tech-tag {
+    padding: 4px 10px;
+    font-size: 0.72rem;
+}
+
+/* Enlaces al pie para que queden alineados entre tarjetas */
+.app-card .project-actions {
+    margin-top: auto;
+    gap: 8px 18px;
+}
 
 .project-screenshot-container::after {
     content: '';

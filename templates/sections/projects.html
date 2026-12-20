@@ -1,26 +1,7 @@
 {% import "_i18n.html" as i18n %}
 {% import "_components.html" as ui %}
-        <section id="projects">
-            {{ ui.section_title(projects.icon, projects.title) }}
 
-            {% for p in projects.projects %}
-            <div class="project-card{% if p.portrait is defined %} project-card--portrait{% endif %}">
-                <div class="project-info">
-                    {% if p.kicker is defined %}{{ i18n.tag('p', p.kicker, 'project-kicker') }}{% endif %}
-                    {{ i18n.tag('h3', p.name) }}
-                    {{ i18n.tag('p', p.description, 'project-desc') }}
-                    <ul class="experience-desc project-highlights">
-                        {% for h in p.highlights %}
-                        {{ i18n.tag('li', h) }}
-                        {% endfor %}
-                    </ul>
-
-                    <div class="tech-stack">
-                        {% for tag in p.tags %}
-                        {{ ui.tech_tag(tag) }}
-                        {% endfor %}
-                    </div>
-
+{% macro actions(p) %}
                     <div class="project-actions">
                         {% if p.live is defined %}
                         <a href="{{ p.live.url }}" target="_blank" class="project-link">
@@ -31,8 +12,9 @@
                             <i class="fab fa-github project-link__icon" aria-hidden="true"></i> {{ i18n.tag('span', p.repo.label) }}
                         </a>
                     </div>
-                </div>
+{% endmacro %}
 
+{% macro gallery(p) %}
                 <div class="project-gallery">
                 <div class="project-screenshot-container">
                     <button class="img-carousel-btn prev-btn" {{ i18n.aria(projects.labels.prev) }}><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
@@ -60,8 +42,54 @@
                     {% endfor %}
                 </p>
                 </div>
+{% endmacro %}
+
+        <section id="projects">
+            {{ ui.section_title(projects.icon, projects.title) }}
+
+            {% for p in projects.projects %}
+            <div class="project-card">
+                <div class="project-info">
+                    {% if p.kicker is defined %}{{ i18n.tag('p', p.kicker, 'project-kicker') }}{% endif %}
+                    {{ i18n.tag('h3', p.name) }}
+                    {{ i18n.tag('p', p.description, 'project-desc') }}
+                    <ul class="experience-desc project-highlights">
+                        {% for h in p.highlights %}
+                        {{ i18n.tag('li', h) }}
+                        {% endfor %}
+                    </ul>
+
+                    <div class="tech-stack">
+                        {% for tag in p.tags %}
+                        {{ ui.tech_tag(tag) }}
+                        {% endfor %}
+                    </div>
+
+                    {{ actions(p) }}
+                </div>
+
+                {{ gallery(p) }}
             </div>
             {% endfor %}
+
+            <div class="apps-block">
+                {{ ui.section_title(projects.apps_icon, projects.apps_title) }}
+                <div class="apps-grid">
+                    {% for p in projects.apps %}
+                    <div class="card app-card">
+                        {{ gallery(p) }}
+                        {{ i18n.tag('h3', p.name) }}
+                        {{ i18n.tag('p', p.description, 'project-desc') }}
+                        <div class="tech-stack">
+                            {% for tag in p.tags %}
+                            {{ ui.tech_tag(tag) }}
+                            {% endfor %}
+                        </div>
+                        {{ actions(p) }}
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
 
             <dialog class="lightbox" id="lightbox" {{ i18n.aria(projects.labels.viewer) }}>
                 <button class="img-carousel-btn lightbox__close" {{ i18n.aria(projects.labels.close) }}><i class="fas fa-xmark" aria-hidden="true"></i></button>

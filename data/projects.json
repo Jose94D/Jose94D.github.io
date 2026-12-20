@@ -190,21 +190,25 @@
     {
       "name": "DynamicLanding",
       "description": {
-        "es": "DynamicLanding es un CMS modular desarrollado con Flask y SQLite para crear y administrar landing pages comerciales. Incluye un panel de administración para gestionar contenido, diseño, blog, SEO, redes sociales, visibilidad de módulos y analíticas de tráfico de forma sencilla y centralizada.",
-        "en": "DynamicLanding is a modular CMS built with Flask and SQLite to create and manage commercial landing pages. It includes an admin panel to manage content, design, blog, SEO, social media, module visibility, and traffic analytics in a simple, centralized way."
+        "es": "CMS modular para crear y administrar landing pages comerciales. El dueño del sitio edita contenido, diseño, blog, SEO, redes sociales y analíticas desde un panel privado, sin tocar código. Nació en Flask y SQLite, y lo migré a FastAPI, React y MySQL.",
+        "en": "Modular CMS to create and manage commercial landing pages. Site owners edit content, design, blog, SEO, social media and analytics from a private panel, no code required. It started on Flask and SQLite, and I migrated it to FastAPI, React and MySQL."
       },
       "highlights": [
         {
-          "es": "CMS para crear y administrar landing pages comerciales, con panel privado con autenticación y un modelo de datos diseñado a medida.",
-          "en": "CMS to create and manage commercial landing pages, with a private authenticated admin panel and a custom-designed data model."
+          "es": "API REST en FastAPI con SQLAlchemy 2 y migraciones con Alembic, panel en React y TypeScript, y landing renderizada en el servidor con Jinja2.",
+          "en": "FastAPI REST API with SQLAlchemy 2 and Alembic migrations, a React and TypeScript admin panel, and a server-rendered landing page with Jinja2."
         },
         {
-          "es": "Blog con CRUD completo, control de visibilidad y orden de módulos, y configuración SEO (meta título, descripción y Open Graph) editable desde el panel, sin tocar código.",
-          "en": "Blog with full CRUD, module visibility and ordering controls, and SEO settings (meta title, description, and Open Graph) editable from the panel, no code changes required."
+          "es": "Secciones que se activan, ocultan y reordenan arrastrando; blog con editor enriquecido, borradores y vista previa; SEO y Open Graph editables.",
+          "en": "Sections that can be enabled, hidden and reordered by dragging; a blog with rich-text editor, drafts and preview; editable SEO and Open Graph."
         },
         {
-          "es": "Módulo de analítica de tráfico con gráficos interactivos por año y mes.",
-          "en": "Traffic analytics module with interactive charts by year and month."
+          "es": "Seguridad: sesión httpOnly, tokens CSRF, límite de intentos de login, HTML saneado e imágenes validadas y sin metadatos.",
+          "en": "Security: httpOnly sessions, CSRF tokens, login rate limiting, sanitized HTML, and validated images stripped of metadata."
+        },
+        {
+          "es": "Analítica por semana, mes y año, con consentimiento de cookies según la Ley 21.719, y tests con pytest contra una base MySQL real.",
+          "en": "Analytics by week, month and year with cookie consent under Chile's Law 21.719, and pytest tests against a real MySQL database."
         }
       ],
       "tags": [
@@ -213,28 +217,40 @@
           "label": "Python"
         },
         {
-          "icon": "fas fa-flask",
-          "label": "Flask"
+          "icon": "fas fa-bolt",
+          "label": "FastAPI"
         },
         {
-          "icon": "fas fa-user-lock",
-          "label": "Flask-Login"
+          "icon": "fas fa-table",
+          "label": "SQLAlchemy"
         },
         {
           "icon": "fas fa-database",
-          "label": "SQLite"
+          "label": "MySQL"
+        },
+        {
+          "icon": "fab fa-react",
+          "label": "React 19"
+        },
+        {
+          "icon": "fas fa-code",
+          "label": "TypeScript"
+        },
+        {
+          "icon": "fas fa-wind",
+          "label": "Tailwind CSS"
         },
         {
           "icon": "fas fa-file-code",
           "label": "Jinja2"
         },
         {
-          "icon": "fab fa-bootstrap",
-          "label": "Bootstrap"
-        },
-        {
           "icon": "fas fa-chart-line",
           "label": "Chart.js"
+        },
+        {
+          "icon": "fas fa-vial",
+          "label": "pytest"
         }
       ],
       "repo": {
@@ -257,125 +273,6 @@
           "caption": {
             "es": "Panel de administración: visibilidad y orden de los módulos",
             "en": "Admin panel: module visibility and order"
-          }
-        }
-      ]
-    },
-    {
-      "name": "Visenda",
-      "description": {
-        "es": "App Android para visitadores en terreno. Importa el kardex de clientes desde Excel, controla las visitas de cada ciclo por empresa y calcula la ruta óptima del día según los horarios de atención. Funciona 100% offline, sin servidor ni cuentas: los datos no salen del teléfono.",
-        "en": "Android app for field sales reps. It imports the client list from Excel, tracks each cycle's visits per company, and calculates the best daily route based on client opening hours. It works 100% offline, with no server or accounts: data never leaves the phone."
-      },
-      "highlights": [
-        {
-          "es": "Optimizador de rutas propio en Kotlin con ventanas de horario y colación, y rutas y mapas offline con Valhalla y MapLibre, descargables por región de Chile.",
-          "en": "Custom route optimizer in Kotlin with time windows and lunch breaks, plus offline routing and maps with Valhalla and MapLibre, downloadable per Chilean region."
-        },
-        {
-          "es": "Importación de Excel con lector .xlsx propio: detecta columnas, agrupa oficinas de un mismo cliente y reimporta sin duplicar ni perder visitas.",
-          "en": "Excel import with a custom .xlsx reader: it detects columns, groups a client's offices, and re-imports without duplicating or losing visits."
-        },
-        {
-          "es": "Seguridad y privacidad: base de datos cifrada con SQLCipher (AES-256), bloqueo biométrico y respaldo cifrado, diseñada considerando la Ley 21.719 de datos personales.",
-          "en": "Security and privacy: database encrypted with SQLCipher (AES-256), biometric lock, and encrypted backups, designed with Chile's Law 21.719 on personal data in mind."
-        },
-        {
-          "es": "Cada push compila el APK en GitHub Actions; los mapas se generan y publican con un flujo propio en el repositorio visenda-mapas.",
-          "en": "Every push builds the APK on GitHub Actions; maps are generated and published by a dedicated workflow in the visenda-mapas repository."
-        }
-      ],
-      "tags": [
-        {
-          "icon": "fas fa-code",
-          "label": "Kotlin"
-        },
-        {
-          "icon": "fas fa-mobile-screen-button",
-          "label": "Jetpack Compose"
-        },
-        {
-          "icon": "fab fa-android",
-          "label": "Android"
-        },
-        {
-          "icon": "fas fa-database",
-          "label": "Room"
-        },
-        {
-          "icon": "fas fa-lock",
-          "label": "SQLCipher"
-        },
-        {
-          "icon": "fas fa-map",
-          "label": "MapLibre"
-        },
-        {
-          "icon": "fas fa-route",
-          "label": "Valhalla"
-        },
-        {
-          "icon": "fas fa-gears",
-          "label": "GitHub Actions"
-        }
-      ],
-      "live": {
-        "url": "https://github.com/Jose94D/Visenda/releases/latest",
-        "icon": "fas fa-download",
-        "label": {
-          "es": "Descargar APK",
-          "en": "Download APK"
-        }
-      },
-      "repo": {
-        "url": "https://github.com/Jose94D/Visenda",
-        "label": {
-          "es": "Ver repositorio en GitHub",
-          "en": "View repository on GitHub"
-        }
-      },
-      "portrait": true,
-      "screenshots": [
-        {
-          "src": "assets/img/captura_visenda_inicio.webp",
-          "caption": {
-            "es": "Inicio: avance del ciclo por empresa y clientes en riesgo",
-            "en": "Home: cycle progress per company and at-risk clients"
-          }
-        },
-        {
-          "src": "assets/img/captura_visenda_clientes.webp",
-          "caption": {
-            "es": "Clientes agrupados por estado y filtrables por empresa",
-            "en": "Clients grouped by status and filterable by company"
-          }
-        },
-        {
-          "src": "assets/img/captura_visenda_perfil.webp",
-          "caption": {
-            "es": "Perfil del cliente con sus visitas por ciclo",
-            "en": "Client profile with visits per cycle"
-          }
-        },
-        {
-          "src": "assets/img/captura_visenda_planificar.webp",
-          "caption": {
-            "es": "Planificar: clientes sugeridos con el motivo de cada uno",
-            "en": "Planning: suggested clients with the reason for each"
-          }
-        },
-        {
-          "src": "assets/img/captura_visenda_ruta.webp",
-          "caption": {
-            "es": "Ruta del día sobre el mapa offline",
-            "en": "Daily route on the offline map"
-          }
-        },
-        {
-          "src": "assets/img/captura_visenda_ajustes.webp",
-          "caption": {
-            "es": "Ajustes: primeros pasos, guía de uso y empresas",
-            "en": "Settings: getting started, user guide, and companies"
           }
         }
       ]
@@ -519,6 +416,285 @@
           "caption": {
             "es": "Panel: ventas con estado de pago y envío",
             "en": "Admin panel: sales with payment and shipping status"
+          }
+        }
+      ]
+    }
+  ],
+  "apps_title": {
+    "es": "Aplicaciones Móviles",
+    "en": "Mobile Apps"
+  },
+  "apps_icon": "fas fa-mobile-screen-button",
+  "apps": [
+    {
+      "name": "Visenda",
+      "description": {
+        "es": "Organiza visitas en terreno: importa clientes desde Excel, calcula la ruta óptima del día con un optimizador propio y cifra los datos. 100% offline.",
+        "en": "Organizes field visits: imports clients from Excel, calculates the best daily route with a custom optimizer, and encrypts the data. 100% offline."
+      },
+      "tags": [
+        {
+          "icon": "fas fa-code",
+          "label": "Kotlin"
+        },
+        {
+          "icon": "fas fa-mobile-screen-button",
+          "label": "Jetpack Compose"
+        },
+        {
+          "icon": "fas fa-lock",
+          "label": "SQLCipher"
+        },
+        {
+          "icon": "fas fa-map",
+          "label": "MapLibre"
+        }
+      ],
+      "live": {
+        "url": "https://github.com/Jose94D/Visenda/releases/latest",
+        "icon": "fas fa-download",
+        "label": {
+          "es": "Descargar APK",
+          "en": "Download APK"
+        }
+      },
+      "repo": {
+        "url": "https://github.com/Jose94D/Visenda",
+        "label": {
+          "es": "Ver repositorio",
+          "en": "View repository"
+        }
+      },
+      "screenshots": [
+        {
+          "src": "assets/img/portada_visenda.webp",
+          "caption": {
+            "es": "Portada de Visenda con el logo de la app",
+            "en": "Visenda cover with the app logo"
+          }
+        },
+        {
+          "src": "assets/img/captura_visenda_inicio.webp",
+          "caption": {
+            "es": "Inicio: avance del ciclo por empresa y clientes en riesgo",
+            "en": "Home: cycle progress per company and at-risk clients"
+          }
+        },
+        {
+          "src": "assets/img/captura_visenda_clientes.webp",
+          "caption": {
+            "es": "Clientes agrupados por estado y filtrables por empresa",
+            "en": "Clients grouped by status and filterable by company"
+          }
+        },
+        {
+          "src": "assets/img/captura_visenda_perfil.webp",
+          "caption": {
+            "es": "Perfil del cliente con sus visitas por ciclo",
+            "en": "Client profile with visits per cycle"
+          }
+        },
+        {
+          "src": "assets/img/captura_visenda_planificar.webp",
+          "caption": {
+            "es": "Planificar: clientes sugeridos con el motivo de cada uno",
+            "en": "Planning: suggested clients with the reason for each"
+          }
+        },
+        {
+          "src": "assets/img/captura_visenda_ruta.webp",
+          "caption": {
+            "es": "Ruta del día sobre el mapa offline",
+            "en": "Daily route on the offline map"
+          }
+        },
+        {
+          "src": "assets/img/captura_visenda_ajustes.webp",
+          "caption": {
+            "es": "Ajustes: primeros pasos, guía de uso y empresas",
+            "en": "Settings: getting started, user guide, and companies"
+          }
+        }
+      ]
+    },
+    {
+      "name": "OtamaTab",
+      "description": {
+        "es": "Convierte tablaturas y archivos de Guitar Pro en tabs para Otamatone, con lector de archivos, sintetizador y detector de tono propios.",
+        "en": "Turns guitar tabs and Guitar Pro files into Otamatone tabs, with a custom file reader, synthesizer and pitch detector."
+      },
+      "tags": [
+        {
+          "icon": "fas fa-code",
+          "label": "Kotlin"
+        },
+        {
+          "icon": "fas fa-mobile-screen-button",
+          "label": "Jetpack Compose"
+        },
+        {
+          "icon": "fas fa-music",
+          "label": "AudioTrack"
+        },
+        {
+          "icon": "fas fa-microphone",
+          "label": "AudioRecord"
+        }
+      ],
+      "live": {
+        "url": "https://github.com/Jose94D/OtamaTab/releases/latest",
+        "icon": "fas fa-download",
+        "label": {
+          "es": "Descargar APK",
+          "en": "Download APK"
+        }
+      },
+      "repo": {
+        "url": "https://github.com/Jose94D/OtamaTab",
+        "label": {
+          "es": "Ver repositorio",
+          "en": "View repository"
+        }
+      },
+      "screenshots": [
+        {
+          "src": "assets/img/portada_otamatab.webp",
+          "caption": {
+            "es": "Portada de OtamaTab con el logo de la app",
+            "en": "OtamaTab cover with the app logo"
+          }
+        },
+        {
+          "src": "assets/img/captura_otamatab_tab.webp",
+          "caption": {
+            "es": "Tab de la canción con la marca que suena resaltada",
+            "en": "Song tab with the current mark highlighted"
+          }
+        },
+        {
+          "src": "assets/img/captura_otamatab_importar.webp",
+          "caption": {
+            "es": "Importar un Guitar Pro: elegir el instrumento",
+            "en": "Importing a Guitar Pro file: choosing the instrument"
+          }
+        },
+        {
+          "src": "assets/img/captura_otamatab_mis_tabs.webp",
+          "caption": {
+            "es": "Mis tabs: buscador, orden y respaldo",
+            "en": "My tabs: search, sorting and backup"
+          }
+        },
+        {
+          "src": "assets/img/captura_otamatab_afinador.webp",
+          "caption": {
+            "es": "Afinador que escucha por el micrófono",
+            "en": "Tuner that listens through the microphone"
+          }
+        },
+        {
+          "src": "assets/img/captura_otamatab_calibrar.webp",
+          "caption": {
+            "es": "Calibración de las marcas del tallo",
+            "en": "Calibrating the marks on the stem"
+          }
+        },
+        {
+          "src": "assets/img/captura_otamatab_modo_oscuro.webp",
+          "caption": {
+            "es": "Modo oscuro con la tab en una sola línea",
+            "en": "Dark mode with the tab on a single line"
+          }
+        },
+        {
+          "src": "assets/img/captura_otamatab_modo_practica.webp",
+          "caption": {
+            "es": "Modo práctica en horizontal",
+            "en": "Landscape practice mode"
+          }
+        }
+      ]
+    },
+    {
+      "name": "RecetarioCafe",
+      "description": {
+        "es": "19 recetas de café paso a paso, con cronómetro de extracción, calculadora de proporción y tazas dibujadas en código. 100% offline.",
+        "en": "19 step-by-step coffee recipes, with an extraction timer, a ratio calculator and cups drawn in code. 100% offline."
+      },
+      "tags": [
+        {
+          "icon": "fas fa-code",
+          "label": "Kotlin"
+        },
+        {
+          "icon": "fas fa-mobile-screen-button",
+          "label": "Jetpack Compose"
+        },
+        {
+          "icon": "fas fa-paintbrush",
+          "label": "Canvas"
+        },
+        {
+          "icon": "fas fa-vial",
+          "label": "JUnit"
+        }
+      ],
+      "repo": {
+        "url": "https://github.com/Jose94D/RecetarioCafe",
+        "label": {
+          "es": "Ver repositorio",
+          "en": "View repository"
+        }
+      },
+      "screenshots": [
+        {
+          "src": "assets/img/portada_recetario.webp",
+          "caption": {
+            "es": "Portada de RecetarioCafe con el logo de la app",
+            "en": "RecetarioCafe cover with the app logo"
+          }
+        },
+        {
+          "src": "assets/img/captura_recetario_menu.webp",
+          "caption": {
+            "es": "Menú con buscador, filtros y bebidas por familia",
+            "en": "Menu with search, filters and drinks by family"
+          }
+        },
+        {
+          "src": "assets/img/captura_recetario_receta.webp",
+          "caption": {
+            "es": "Receta del capuchino con sus capas ilustradas",
+            "en": "Cappuccino recipe with its illustrated layers"
+          }
+        },
+        {
+          "src": "assets/img/captura_recetario_preparacion.webp",
+          "caption": {
+            "es": "Ingredientes según la dosis y pasos de preparación",
+            "en": "Ingredients by dose and preparation steps"
+          }
+        },
+        {
+          "src": "assets/img/captura_recetario_extraccion.webp",
+          "caption": {
+            "es": "Calculadora 1:2 y cronómetro de extracción",
+            "en": "1:2 calculator and extraction timer"
+          }
+        },
+        {
+          "src": "assets/img/captura_recetario_tecnicas.webp",
+          "caption": {
+            "es": "Técnicas básicas del barista",
+            "en": "Basic barista techniques"
+          }
+        },
+        {
+          "src": "assets/img/captura_recetario_oscuro.webp",
+          "caption": {
+            "es": "Receta del caramel macchiato en modo oscuro",
+            "en": "Caramel macchiato recipe in dark mode"
           }
         }
       ]

@@ -10,8 +10,7 @@
         grid-template-columns: 1fr;
         gap: 24px;
     }
-    .project-card,
-    .project-card--portrait {
+    .project-card {
         grid-template-columns: minmax(0, 1fr);
         gap: 24px;
     }
@@ -52,6 +51,33 @@
     .grid-2 {
         grid-template-columns: 1fr;
         gap: 20px;
+    }
+
+    /* Apps en una fila que se desliza de lado; la siguiente tarjeta asoma por el borde */
+    .apps-block {
+        margin-top: 40px;
+    }
+
+    .apps-grid {
+        grid-template-columns: none;
+        grid-auto-flow: column;
+        grid-auto-columns: min(78%, 300px);
+        gap: 14px;
+        margin: 0 -16px;
+        padding: 6px 16px 16px;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        scroll-snap-type: x mandatory;
+        scroll-padding-inline: 16px;
+        scrollbar-width: thin;
+    }
+
+    .app-card {
+        scroll-snap-align: start;
+    }
+
+    .app-card .carousel-dots {
+        display: none;
     }
 
     .nav-container {

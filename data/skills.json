@@ -21,8 +21,8 @@
           "title": "Backend",
           "lines": [
             {
-              "es": "Python, Flask, Flask Blueprints, Jinja2, Node.js, Express, APIs REST, autenticación (JWT, bcrypt), paneles de administración, web scraping (Requests, BeautifulSoup4), APScheduler",
-              "en": "Python, Flask, Flask Blueprints, Jinja2, Node.js, Express, REST APIs, authentication (JWT, bcrypt), admin panels, web scraping (Requests, BeautifulSoup4), APScheduler"
+              "es": "Python, Flask, FastAPI, SQLAlchemy, Flask Blueprints, Jinja2, Node.js, Express, APIs REST, autenticación (JWT, bcrypt), paneles de administración, web scraping (Requests, BeautifulSoup4), APScheduler",
+              "en": "Python, Flask, FastAPI, SQLAlchemy, Flask Blueprints, Jinja2, Node.js, Express, REST APIs, authentication (JWT, bcrypt), admin panels, web scraping (Requests, BeautifulSoup4), APScheduler"
             }
           ]
         },
@@ -31,8 +31,8 @@
           "title": "Frontend",
           "lines": [
             {
-              "es": "JavaScript, React, Redux Toolkit, Vite, HTML5, CSS3, Bootstrap, Chart.js, diseño responsivo",
-              "en": "JavaScript, React, Redux Toolkit, Vite, HTML5, CSS3, Bootstrap, Chart.js, responsive design"
+              "es": "JavaScript, TypeScript, React, Redux Toolkit, Vite, HTML5, CSS3, Bootstrap, Tailwind CSS, Chart.js, diseño responsivo",
+              "en": "JavaScript, TypeScript, React, Redux Toolkit, Vite, HTML5, CSS3, Bootstrap, Tailwind CSS, Chart.js, responsive design"
             }
           ]
         },
