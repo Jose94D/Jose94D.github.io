@@ -34,8 +34,8 @@
     {
       "name": "GunplaScraper-Chile",
       "description": {
-        "es": "Radar de precios de Gunpla en Chile, publicado en su propio dominio. Recorre automáticamente las tiendas especializadas, agrupa en un solo producto las publicaciones de un mismo modelo y guarda el historial de precios de cada tienda.",
-        "en": "Gunpla price tracker for Chile, live on its own domain. It automatically crawls specialized stores, groups each model's listings into a single product, and keeps a price history per store."
+        "es": "Radar de precios de Gunpla en Chile, automatizado y publicado en su propio dominio. Recorre solo las tiendas especializadas, agrupa en un solo producto las publicaciones de un mismo modelo y guarda el historial de precios de cada tienda.",
+        "en": "Automated Gunpla price tracker for Chile, live on its own domain. It crawls specialized stores on its own, groups each model's listings into a single product, and keeps a price history per store."
       },
       "tags": [
         {
@@ -166,8 +166,8 @@
       ],
       "highlights": [
         {
-          "es": "Sitio en producción con cerca de 300 kits disponibles, actualizado dos veces al día: 8 scrapers integrados, 7 tiendas activas en el sitio publicado.",
-          "en": "Production site with around 300 available kits, updated twice a day: 8 integrated scrapers, 7 stores active on the live site."
+          "es": "Proceso automatizado en producción: la recolección de precios se ejecuta sola dos veces al día, con 8 scrapers integrados y 7 tiendas activas en el sitio publicado.",
+          "en": "Automated process in production: price collection runs on its own twice a day, with 8 integrated scrapers and 7 stores active on the live site."
         },
         {
           "es": "Scraping responsable: cada tienda se evaluó contra su robots.txt, con pausas entre páginas y reintentos ante errores temporales.",
@@ -262,14 +262,14 @@
       },
       "screenshots": [
         {
-          "src": "assets/img/captura_landing_1.png",
+          "src": "assets/img/captura_landing_1.webp",
           "caption": {
             "es": "Landing pública con portada, presentación y contacto",
             "en": "Public landing page with hero, about, and contact sections"
           }
         },
         {
-          "src": "assets/img/captura_landing_2.png",
+          "src": "assets/img/captura_landing_2.webp",
           "caption": {
             "es": "Panel de administración: visibilidad y orden de los módulos",
             "en": "Admin panel: module visibility and order"
@@ -287,8 +287,8 @@
         "en": "Capstone project"
       },
       "description": {
-        "es": "Tienda online de accesorios automotrices con panel de administración, nacida como mi seminario de título (2023) y modernizada en 2026. Los clientes navegan el catálogo, arman su carro y pagan con PayPal; el administrador gestiona productos, pedidos y usuarios.",
-        "en": "Online store for car accessories with an admin panel, built as my degree capstone project (2023) and modernized in 2026. Customers browse the catalog, fill their cart and pay with PayPal; the admin manages products, orders and users."
+        "es": "Tienda online de accesorios automotrices con panel de administración, nacida como mi seminario de título (2023) y modernizada en 2026. Los clientes navegan el catálogo, arman su carro y completan la compra en pasos; el administrador gestiona productos, pedidos y usuarios.",
+        "en": "Online store for car accessories with an admin panel, built as my degree capstone project (2023) and modernized in 2026. Customers browse the catalog, fill their cart and go through a step-by-step checkout; the admin manages products, orders and users."
       },
       "highlights": [
         {
@@ -332,10 +332,6 @@
         {
           "icon": "fas fa-key",
           "label": "JWT"
-        },
-        {
-          "icon": "fab fa-paypal",
-          "label": "PayPal"
         },
         {
           "icon": "fab fa-bootstrap",
@@ -386,8 +382,8 @@
         {
           "src": "assets/img/captura_ecommerce_confirmar_pedido.webp",
           "caption": {
-            "es": "Resumen del pedido antes de pagar con PayPal",
-            "en": "Order summary before paying with PayPal"
+            "es": "Resumen del pedido antes de pagar",
+            "en": "Order summary before payment"
           }
         },
         {

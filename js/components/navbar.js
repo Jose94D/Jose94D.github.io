@@ -12,12 +12,9 @@ export function initNavbar() {
         });
 
         navLinks.forEach(link => {
-            link.classList.remove('active');
-            if (link.getAttribute('href') === `#${current}`) {
-                link.classList.add('active');
-            }
+            link.classList.toggle('active', link.getAttribute('href') === `#${current}`);
         });
-    });
+    }, { passive: true });
 
     // Menú en celular
     const toggle = document.getElementById('nav-toggle');

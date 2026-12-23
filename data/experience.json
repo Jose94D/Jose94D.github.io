@@ -35,21 +35,16 @@
               "en": "Provide tailored hardware maintenance and software integration to optimize clients' computing environments."
             }
           ]
-        }
-      ]
-    },
-    {
-      "layout": "card-space-between",
-      "jobs": [
+        },
         {
           "title": {
             "es": "Docente de Programación",
             "en": "Programming Instructor"
           },
-          "company": "CFT San Agustín / CFT Estatal del Maule",
+          "company": "CFT Estatal del Maule",
           "date": {
-            "es": "Marzo 2024 – Presente",
-            "en": "March 2024 – Present"
+            "es": "Marzo 2024 – Presente · CFT San Agustín: agosto – diciembre 2025",
+            "en": "March 2024 – Present · CFT San Agustín: August – December 2025"
           },
           "bullets": [
             {
@@ -65,7 +60,12 @@
               "en": "Design course materials and technical guides for Software Security, Advanced Programming II, and IT Service Management."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "layout": "card-flex-start",
+      "jobs": [
         {
           "title": {
             "es": "Técnico Informático y Soporte TI",
@@ -88,6 +88,27 @@
             {
               "es": "Resolví fallas de hardware y software, reduciendo en 20% los tiempos de inactividad.",
               "en": "Resolved hardware and software failures, reducing downtime by 20%."
+            }
+          ]
+        },
+        {
+          "title": {
+            "es": "Líder de Proyecto de Desarrollo (práctica)",
+            "en": "Development Project Lead (internship)"
+          },
+          "company": "CFT San Agustín",
+          "date": {
+            "es": "Noviembre – Diciembre 2020",
+            "en": "November – December 2020"
+          },
+          "bullets": [
+            {
+              "es": "Lideré el equipo que creó una plataforma web de simulación para la carrera de Trabajo Social.",
+              "en": "Led the team that built a web simulation platform for the Social Work program."
+            },
+            {
+              "es": "Levanté requerimientos en reuniones con el cliente interno y elaboré la documentación técnica.",
+              "en": "Gathered requirements in meetings with the internal client and wrote the technical documentation."
             }
           ]
         }

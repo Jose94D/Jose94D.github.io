@@ -1,8 +1,8 @@
 {
   "name": "José Dinamarca",
   "role": {
-    "es": "Desarrollador Full Stack Junior",
-    "en": "Junior Full Stack Developer"
+    "es": "Desarrollador Full Stack",
+    "en": "Full Stack Developer"
   },
   "avatar": {
     "src": "assets/img/avatar.jpg",
@@ -16,8 +16,8 @@
     },
     "paragraphs": [
       {
-        "es": "Desarrollador Full Stack Junior con base en Python (Flask, FastAPI) y JavaScript (React), Ingeniero de Ejecución en Computación e Informática. Vengo de soporte TI y docencia en programación, donde reviso código y acompaño a equipos de estudiantes en el diseño de sus proyectos. He construido aplicaciones web completas por mi cuenta, desde el modelo de datos hasta el panel de administración, además de apps Android que funcionan sin conexión. Busco mi primer rol como desarrollador Full Stack o Backend, en modalidad remota o híbrida.",
-        "en": "Junior Full Stack Developer with a foundation in Python (Flask, FastAPI) and JavaScript (React), and a degree as a Computer Science & IT Engineer. I come from IT support and programming instruction, where I review code and guide student teams in designing their projects. I have built complete web applications on my own, from the data model to the admin panel, as well as Android apps that work offline. I am looking for my first Full Stack or Backend developer role, remote or hybrid."
+        "es": "Desarrollador Full Stack con base en Python (Flask, FastAPI) y JavaScript (React), Ingeniero de Ejecución en Computación e Informática. Vengo de soporte TI y docencia en programación, donde reviso código y acompaño a equipos de estudiantes en el diseño de sus proyectos. He construido aplicaciones web completas por mi cuenta, desde el modelo de datos hasta el panel de administración, además de apps Android que funcionan sin conexión. Busco un rol como desarrollador Full Stack o Backend, en modalidad remota o híbrida.",
+        "en": "Full Stack Developer with a foundation in Python (Flask, FastAPI) and JavaScript (React), and a degree as a Computer Science & IT Engineer. I come from IT support and programming instruction, where I review code and guide student teams in designing their projects. I have built complete web applications on my own, from the data model to the admin panel, as well as Android apps that work offline. I am looking for a Full Stack or Backend developer role, remote or hybrid."
       }
     ]
   },

@@ -25,8 +25,9 @@
 }
 
 @media (max-width: 768px) {
-    body {
-        background-attachment: scroll;
+    body::before {
+        position: absolute;
+        will-change: auto;
     }
 
     .card::before,

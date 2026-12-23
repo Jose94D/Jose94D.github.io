@@ -12,15 +12,13 @@ document.addEventListener('DOMContentLoaded', () => {
     document.addEventListener('mousemove', e => {
         if (window.innerWidth <= 768 || window.matchMedia('(hover: none)').matches) return;
 
-        const cards = document.querySelectorAll('.card, .project-card, .contact-grid, .hero-content, .profile-sidebar');
-        cards.forEach(card => {
-            const rect = card.getBoundingClientRect();
-            const x = e.clientX - rect.left;
-            const y = e.clientY - rect.top;
-            card.style.setProperty('--x', `${x}px`);
-            card.style.setProperty('--y', `${y}px`);
-        });
-    });
+        // Solo la tarjeta bajo el cursor: en las demás el efecto es invisible
+        const card = e.target.closest('.card, .project-card, .contact-grid, .hero-content, .profile-sidebar');
+        if (!card) return;
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--x', `${e.clientX - rect.left}px`);
+        card.style.setProperty('--y', `${e.clientY - rect.top}px`);
+    }, { passive: true });
 
     // 3. Feedback al descargar el CV
     const cvDownloadBtn = document.getElementById('btn-cv');

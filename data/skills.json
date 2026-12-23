@@ -54,8 +54,8 @@
           },
           "lines": [
             {
-              "es": "SQL, SQLite, PostgreSQL, MySQL, MongoDB (Mongoose), modelado entidad-relación",
-              "en": "SQL, SQLite, PostgreSQL, MySQL, MongoDB (Mongoose), entity-relationship modeling"
+              "es": "SQL, SQLite, MySQL, MongoDB (Mongoose), modelado entidad-relación",
+              "en": "SQL, SQLite, MySQL, MongoDB (Mongoose), entity-relationship modeling"
             }
           ]
         },
@@ -88,7 +88,7 @@
             "en": "Basic knowledge"
           },
           "lines": [
-            "Java, C#, Oracle, Power BI",
+            "PostgreSQL, Java, C#, Oracle, Power BI",
             {
               "es": "Scrum (certificado SFC), metodologías ágiles, Trello, Jira",
               "en": "Scrum (SFC certified), agile methodologies, Trello, Jira"
@@ -111,7 +111,7 @@
             "en": "Computer Science & IT Engineering (Ingeniería de Ejecución)"
           },
           "lines": [
-            "Universidad Católica del Maule (2021 – 2023)"
+            { "es": "Universidad Católica del Maule (2021 – 2023) · Con distinción", "en": "Universidad Católica del Maule (2021 – 2023) · With distinction" }
           ]
         },
         {
@@ -121,7 +121,7 @@
             "en": "Higher-Level Technician in Programming and Systems Analysis"
           },
           "lines": [
-            "CFT San Agustín (2018 – 2021)"
+            { "es": "CFT San Agustín (2018 – 2021) · Con distinción máxima", "en": "CFT San Agustín (2018 – 2021) · With highest distinction" }
           ]
         },
         {
@@ -158,8 +158,8 @@
               "en": "Spanish (native)"
             },
             {
-              "es": "Inglés intermedio B2 (oral y escrito)",
-              "en": "English, intermediate B2 (spoken and written)"
+              "es": "Inglés intermedio alto B2 (oral y escrito)",
+              "en": "English, upper-intermediate B2 (spoken and written)"
             }
           ]
         }

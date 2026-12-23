@@ -6,12 +6,12 @@
     "google_site_verification": "19XCE3zJjSXNf-7TdAcSUYZN12dsNW2GK9_PqxUCNUo",
     "favicon": "assets/icons/favicon.png",
     "title": {
-      "es": "José Dinamarca | Desarrollador Full Stack Junior",
-      "en": "José Dinamarca | Junior Full Stack Developer"
+      "es": "José Dinamarca | Desarrollador Full Stack",
+      "en": "José Dinamarca | Full Stack Developer"
     },
     "description": {
-      "es": "Desarrollador Full Stack Junior en Python, Flask y JavaScript. Proyectos, experiencia y habilidades. Busco mi primer rol Full Stack o Backend, remoto o híbrido.",
-      "en": "Junior Full Stack Developer in Python, Flask, and JavaScript. Projects, experience, and skills. Looking for my first Full Stack or Backend role, remote or hybrid."
+      "es": "Desarrollador Full Stack en Python, Flask y JavaScript. Proyectos, experiencia y habilidades. Busco un rol Full Stack o Backend, remoto o híbrido.",
+      "en": "Full Stack Developer in Python, Flask, and JavaScript. Projects, experience, and skills. Looking for a Full Stack or Backend role, remote or hybrid."
     }
   },
   "assets": {
@@ -117,7 +117,7 @@
   ],
   "person": {
     "name": "José Dinamarca",
-    "job_title": "Desarrollador Full Stack Junior",
+    "job_title": "Desarrollador Full Stack",
     "email": "jose.m.dinamarca@gmail.com",
     "alumni_of": [
       {
