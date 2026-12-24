@@ -8,6 +8,11 @@
                             <i class="{{ p.live.icon }} project-link__icon" aria-hidden="true"></i> {{ i18n.tag('span', p.live.label) }}
                         </a>
                         {% endif %}
+                        {% if p.page is defined %}
+                        <a href="{{ p.page.url }}" target="_blank" class="project-link">
+                            <i class="{{ p.page.icon }} project-link__icon" aria-hidden="true"></i> {{ i18n.tag('span', p.page.label) }}
+                        </a>
+                        {% endif %}
                         <a href="{{ p.repo.url }}" target="_blank" class="project-link">
                             <i class="fab fa-github project-link__icon" aria-hidden="true"></i> {{ i18n.tag('span', p.repo.label) }}
                         </a>

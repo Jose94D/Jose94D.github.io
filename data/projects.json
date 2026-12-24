@@ -546,6 +546,14 @@
           "en": "Download APK"
         }
       },
+      "page": {
+        "url": "https://jose94d.github.io/OtamaTab/",
+        "icon": "fas fa-globe",
+        "label": {
+          "es": "Ver página",
+          "en": "View website"
+        }
+      },
       "repo": {
         "url": "https://github.com/Jose94D/OtamaTab",
         "label": {
@@ -615,8 +623,8 @@
     {
       "name": "RecetarioCafe",
       "description": {
-        "es": "19 recetas de café paso a paso, con cronómetro de extracción, calculadora de proporción y tazas dibujadas en código. 100% offline.",
-        "en": "19 step-by-step coffee recipes, with an extraction timer, a ratio calculator and cups drawn in code. 100% offline."
+        "es": "23 recetas de café paso a paso, con cronómetro de extracción, calculadora de proporción y tazas dibujadas en código. 100% offline.",
+        "en": "23 step-by-step coffee recipes, with an extraction timer, a ratio calculator and cups drawn in code. 100% offline."
       },
       "tags": [
         {
@@ -636,6 +644,22 @@
           "label": "JUnit"
         }
       ],
+      "live": {
+        "url": "https://github.com/Jose94D/RecetarioCafe/releases/latest",
+        "icon": "fas fa-download",
+        "label": {
+          "es": "Descargar APK",
+          "en": "Download APK"
+        }
+      },
+      "page": {
+        "url": "https://jose94d.github.io/RecetarioCafe/",
+        "icon": "fas fa-globe",
+        "label": {
+          "es": "Ver página",
+          "en": "View website"
+        }
+      },
       "repo": {
         "url": "https://github.com/Jose94D/RecetarioCafe",
         "label": {
